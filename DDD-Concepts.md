@@ -96,6 +96,20 @@ Microservices teams use DDD patterns
 > • Document the relationships using Context Maps
 
 
+![image](https://github.com/user-attachments/assets/0c4b11f1-89a2-4963-9b5c-aced5b96afc8)
+
+![image](https://github.com/user-attachments/assets/b87f3618-6648-4f66-a288-d7f898980699)
+
+![image](https://github.com/user-attachments/assets/4fc0a6c8-1fd7-434c-84d3-a660bc2b111f)
+
+![image](https://github.com/user-attachments/assets/9eaa74c7-4728-4f27-97b0-ab7c64eb1e15)
+![image](https://github.com/user-attachments/assets/1e5cd525-1228-412c-81b4-4b3861d43355)
+![image](https://github.com/user-attachments/assets/197e890b-ee16-449c-9c59-35b0e4cace6c)
+![image](https://github.com/user-attachments/assets/a9c676d7-f317-44ed-a799-e708aa75adae)
+
+* Separate Ways Teams can work on BC independently 
+* Partnership Teams MUST coordinate to make changes
+* Shared Kernel Coordination needed ONLY for making changes to the shared components
 
 
 
