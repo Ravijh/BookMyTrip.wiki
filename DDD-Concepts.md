@@ -38,7 +38,9 @@ Characteristics of Bounded Contexts
 2. Domain model built for a BC applicable ONLY within its boundaries
 3. Language used in BC does NOT suffer from Linguistic Challenges
 
+MODELS CAN EVOLVE INDEPENDENTLY !!!
 
+Each Bounded Context has its own Ubiquitous Language; that is meaningful only within that bounded context
 
 
 
