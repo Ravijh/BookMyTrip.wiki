@@ -51,6 +51,27 @@ DDD suggests breaking the problem space into Bounded Contexts
 
 **# Do NOT get hung up on finding the perfect boundaries for the bounded contexts in your domain OK to start with some boundary than None** 
 
+### Bounded Contexts are independent but NOT isolated from other BCs around them; models in BCs collaborate to fulfil requirements of a system
+
+![image](https://github.com/user-attachments/assets/8b637384-b146-4cf3-8ac0-8eb76f2a6422)
+
+![image](https://github.com/user-attachments/assets/61998822-69f1-485f-acc6-9f2a2de376ad)
+
+![image](https://github.com/user-attachments/assets/b466bcf8-deed-487a-b341-e50ddcfd48fe)
+
+![image](https://github.com/user-attachments/assets/fb7cf91b-ae6d-4b13-abbc-aa30e1267ec7)
+
+![image](https://github.com/user-attachments/assets/840c8764-810d-47f8-86bd-3d8f35afe562)
+
+![image](https://github.com/user-attachments/assets/7f14c7dc-8f7b-4e82-a02f-064a89e6ee0f)
+
+![image](https://github.com/user-attachments/assets/d70bff5c-d8b3-4ebb-b382-04862ade6744)
+
+
+
+
+
+
 
 
 
