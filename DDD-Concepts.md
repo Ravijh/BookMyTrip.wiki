@@ -112,6 +112,41 @@ Microservices teams use DDD patterns
 * Shared Kernel Coordination needed ONLY for making changes to the shared components
 
 
+![image](https://github.com/user-attachments/assets/8c72a314-9c01-4d95-914f-e5b1cb7d062b)
+
+![image](https://github.com/user-attachments/assets/db710e62-3875-4fa6-a2f1-2625c0409794)
+
+![image](https://github.com/user-attachments/assets/36c2c483-1bd0-43ea-a273-30fc07c96226)
+
+![image](https://github.com/user-attachments/assets/4b214a03-9b8a-4a98-b128-4d16f1be881a)
+
+![image](https://github.com/user-attachments/assets/af3f0758-8eb4-47de-887f-17d3a81aef9a)
+
+
+![image](https://github.com/user-attachments/assets/c6e10578-dabe-4c40-b2d9-2147ed8ef9d8)
+
+
+![image](https://github.com/user-attachments/assets/1b0b7814-0a42-4eca-be0f-5043dbfca70a)
+
+
+Quick Review
+* Customer-Supplier Upstream BC adjusts to the needs of Downstream BC
+* Conformist Downstream conforms to the Upstream Models  - Upstream has no knowledge of Downstream
+* ACL Protects the Downstream from Upstream i.e., model translation isolated to the ACL layer
+* Asymmetric Relation Downstream BC depends on the Upstream BC
+
+![image](https://github.com/user-attachments/assets/648f455a-c842-4c23-935b-49c862a86c34)
+
+![image](https://github.com/user-attachments/assets/11be105c-64e8-4027-a254-b86af13cdd67)
+
+**OHS -> Open Host Service **
+
+![image](https://github.com/user-attachments/assets/bd41a25f-5865-4bfe-a62f-94863fce88d8)
+
+
+![image](https://github.com/user-attachments/assets/1ad9d529-8e50-4f88-8d1d-5f2920f75227)
+
+
 
 
 
