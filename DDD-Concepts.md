@@ -27,7 +27,16 @@ Bounded Context
 
 ![image](https://github.com/user-attachments/assets/8b6a3407-845e-476d-83e9-38842954a14b)
 
-![image](https://github.com/user-attachments/assets/da7a29b4-1548-4c26-8e4c-4f9278e104cb)
+* DDD addresses the problems with common domain model by breaking the domain into independent parts referred to as the Bounded Contexts
+
+* BOUNDED => Limited to Within some kind of boundary
+
+* Independent => Free from outside control Not dependent on another entity
+
+Characteristics of Bounded Contexts
+1. Each BC represented with its OWN domain model
+2. Domain model built for a BC applicable ONLY within its boundaries
+3. Language used in BC does NOT suffer from Linguistic Challenges
 
 
 
