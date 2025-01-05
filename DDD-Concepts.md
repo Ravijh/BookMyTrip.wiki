@@ -11,6 +11,7 @@
 DDD suggests setting up a common language (set of terms) within each business context
 Ubiquitous = Constantly encountered or seen 
 
+![image](https://github.com/user-attachments/assets/45052045-28d6-4bbd-84e4-d8585a97d902)
 
 
 
