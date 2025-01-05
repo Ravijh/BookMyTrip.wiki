@@ -42,7 +42,14 @@ MODELS CAN EVOLVE INDEPENDENTLY !!!
 
 Each Bounded Context has its own Ubiquitous Language; that is meaningful only within that bounded context
 
+DDD suggests breaking the problem space into Bounded Contexts
+1. Models developed independently within each BC
+2. Model applicable within the BC
+3. Each BC has a Ubiquitous Language
 
+![image](https://github.com/user-attachments/assets/360784c2-697f-41e0-b679-bd9dad0972ae)
+
+**# Do NOT get hung up on finding the perfect boundaries for the bounded contexts in your domain OK to start with some boundary than None** 
 
 
 
