@@ -67,7 +67,12 @@ DDD suggests breaking the problem space into Bounded Contexts
 
 ![image](https://github.com/user-attachments/assets/d70bff5c-d8b3-4ebb-b382-04862ade6744)
 
+![image](https://github.com/user-attachments/assets/9ec9e98b-8b2b-494b-a5b4-7926faeb3d23)
 
+## Manage the BC Relationships 
+Microservices teams use DDD patterns
+• Remember "Big Ball of Mud" is an anti-pattern 
+• Document the relationships using Context Maps
 
 
 
