@@ -69,10 +69,36 @@ DDD suggests breaking the problem space into Bounded Contexts
 
 ![image](https://github.com/user-attachments/assets/9ec9e98b-8b2b-494b-a5b4-7926faeb3d23)
 
-## Manage the BC Relationships 
-Microservices teams use DDD patterns
+## Manage the BC Relationships  
+
+Microservices teams use DDD patterns 
 • Remember "Big Ball of Mud" is an anti-pattern 
 • Document the relationships using Context Maps
+
+
+![image](https://github.com/user-attachments/assets/96cec832-7256-49b1-9ff1-b415ce9124eb)
+
+* **ACL => Anti Corruption Layer **
+* **CF => Conformist Pattern **
+* **OHS => Open Host Service **
+* **PL =>  Published Language** 
+
+**# * **Benefits of Context Mapping****
+* **• Helps in understanding the inter dependencies**
+* **• Gauge the Level of Collaboration needed between teams**
+* **• Easy to understand the big picture**
+* **• Helps with refinement of the BCs | models**
+
+
+> Quick Review
+> • Avoid creating Big Ball of Mud
+> • Use well defined relationship patterns in your models
+> • Document the relationships using Context Maps
+
+
+
+
+
 
 
 
