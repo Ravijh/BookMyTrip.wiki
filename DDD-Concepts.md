@@ -146,6 +146,16 @@ Quick Review
 
 ![image](https://github.com/user-attachments/assets/1ad9d529-8e50-4f88-8d1d-5f2920f75227)
 
+![image](https://github.com/user-attachments/assets/1dca4db2-8778-499b-98ac-f91bd16870b2)
+
+![image](https://github.com/user-attachments/assets/5af78f21-1d88-4855-810f-0173b688848f)
+
+### **Open Host Service (OHS)**
+### **Published Language (PL)**
+### **Upstream BC exposes common services**
+### **Common Language created managed by the team for OHS**
+
+![image](https://github.com/user-attachments/assets/1a916bd0-f6a6-4d3a-bfde-af21593ef75b)
 
 
 
